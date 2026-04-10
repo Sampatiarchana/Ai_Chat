@@ -83,4 +83,5 @@ def get_history(email: str, db: Session = Depends(get_db)):
 # ===========================
 # ✅ INCLUDE CHAT ROUTER
 # ===========================
+uuehkj
 app.include_router(chat_router)
